@@ -2,9 +2,13 @@ use yew::prelude::*;
 
 #[function_component(Home)] 
 pub fn home_page() -> Html {          
-        html! {
+    
+    html! {
         <main>
             <h1>{ "Welcome to Quetube" }</h1>
+            <>
+                <p>{"Haiii~ Welcome to "}<strong>{"QueTube"}<strong/></p>
+            </>
         </main>
     }
 }
