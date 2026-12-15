@@ -2,11 +2,8 @@ use yew::prelude::*;
 
 #[function_component(App)]
 fn app() -> Html {
-
     html! {
-        <main>
-            <h1>{ "Hello, Quetube!" }</h1>
-        </main>
+        < Home />
     }
 }
 
