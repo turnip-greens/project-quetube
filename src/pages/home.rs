@@ -7,7 +7,7 @@ pub fn home_page() -> Html {
         <main>
             <h1>{ "Welcome to Quetube" }</h1>
             <>
-                <p>{"Haiii~ Welcome to "}<strong>{"QueTube"}</strong></p>
+                <p>{"Haiii~ Welcome to "}<strong>{"QueTube"}</strong>{"!!! Want to watch anime without those pesky ads or service fee's."}</p>
             </>
         </main>
     }
