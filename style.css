@@ -1,10 +1,10 @@
 @font-face {
   font-family: "DG16";
-  src: url("assets/fonts/DotGothic16-Regular.ttf") format("ttf");
+  src: url("assets/fonts/DotGothic16-Regular.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
 
-* {
+body {
   font-family: "DG16", sans-serif;
 }
